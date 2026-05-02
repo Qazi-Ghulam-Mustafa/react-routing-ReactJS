@@ -1,0 +1,28 @@
+nav{
+    /* margin: 20px 0; */
+    display: flex;
+    background: white;
+    color: rgb(0, 0, 0);
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+}
+.heading{
+    margin-left: 100px;
+}
+.link-container{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+.link{
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+/* h1{
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+} */
